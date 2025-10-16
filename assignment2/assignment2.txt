@@ -1,0 +1,39 @@
+CODE:
+#include <iostream>
+// EGEMEN AKDAN 67895
+
+void fillArray(int a[], int size) {
+  for (int i = 0; i < size; i++) {
+    std::cout << "Enter an integer number:";
+    std::cin >> a[i];
+    
+  }
+}
+void printArray(int a[], int size) {
+  for (int i = 0; i < size; i++) {
+    std::cout << a[i] << " ";
+  }
+    std::cout << std::endl;
+}
+int main() {
+  int intArr[10];
+  fillArray(intArr, 10);
+  printArray(intArr, 10);
+  return 0;
+}
+
+OUTPUT:
+➜  assignment2 git:(main) ✗ clang++ -o mac main.cpp 
+➜  assignment2 git:(main) ✗ ./mac 
+Enter an integer number:15
+Enter an integer number:199
+Enter an integer number:13
+Enter an integer number:1
+Enter an integer number:2
+Enter an integer number:3
+Enter an integer number:4
+Enter an integer number:5
+Enter an integer number:6
+Enter an integer number:778
+15 199 13 1 2 3 4 5 6 778 
+➜  assignment2 git:(main) ✗  

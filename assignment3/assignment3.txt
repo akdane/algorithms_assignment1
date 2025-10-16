@@ -1,0 +1,53 @@
+CODE:
+§§§
+#include <iostream>
+#include <array>
+
+// EGEMEN AKDAN 67895
+const int MAXSIZE= 10;
+
+
+
+void fillArray(std::array<int, MAXSIZE> arry, int size){
+    if(size > MAXSIZE){
+        std::cout << "Size must not be greater than" << MAXSIZE << std::endl;
+        return;
+    }
+    for(int i = 0; i < size; i++){
+        std::cout << "Enter an integer number:";
+        std::cin >> arry[i]; 
+    }
+}
+
+void printArray(std::array<int, MAXSIZE> arry, int size){
+    for(int i = 0; i < size; i++){
+        std::cout << arry[i] << " ";
+    }
+    std::cout << std::endl;
+}
+
+int main(){
+    std::array<int, MAXSIZE> arry;
+    fillArray(arry, MAXSIZE);
+    printArray(arry, MAXSIZE);
+    return 0;
+}
+§§§
+
+
+
+OUT:
+➜  assignment3 git:(main) ✗ ./app.out
+Enter an integer number:123
+Enter an integer number:123
+Enter an integer number:1233
+Enter an integer number:5
+Enter an integer number:2
+Enter an integer number:3
+Enter an integer number:6
+Enter an integer number:9
+Enter an integer number:0
+Enter an integer number:12
+1 -287342568 1 644893 268435455 1807035336 1 -287342568 1 -287342416 
+➜  assignment3 git:(main) ✗ 
+
