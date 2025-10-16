@@ -1,0 +1,15 @@
+
+EGEMEN AKDAN 67895
+
+OUT:
+➜  assignmnet4 git:(main) ✗ ./program.out 
+Enter the element at row 0 and column 0: 1
+Enter the element at row 0 and column 1: 2
+Enter the element at row 1 and column 0: 3
+Enter the element at row 1 and column 1: 4
+1 1073741824 -267472152 1 
+➜  assignmnet4 git:(main) ✗  
+
+
+REPO:
+https://github.com/akdane/algorithms_assignments/tree/main/assignmnet4
